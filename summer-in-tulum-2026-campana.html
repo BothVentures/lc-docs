@@ -1,0 +1,677 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
+<title>Summer in Tulum, la campaña</title>
+<meta name="description" content="La campaña sucesora de Black Friday: qué medimos, qué se vende, las seis decisiones, las fases con su plata, las piezas armadas y lo que falta para prenderla.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap">
+<style>
+/* Mismo sistema que «Black Friday, la campaña»: arco en la apertura, cobre como marca, Cormorant 300 + Jost, dos fondos. */
+:root {
+  --bg: #FBFAF7; --surface: #F3EEE6; --raised: #FFFFFF; --fg: #1A1611; --muted: #6E6253; --line: #DDD3C4;
+  --copper: #B4835A; --copper-ink: #87582F; --copper-soft: #EBDCCB;
+  --hero-bg: #0E0C0A; --hero-fg: #E9E2D6; --hero-copper: #C99A6D;
+  --ok: #5C6B2E; --ok-soft: #E6E8D6; --warn: #8A6414; --warn-soft: #F2E7CC; --bad: #A2452B; --bad-soft: #F3DDD4;
+  --hatch: #9C8F7E;
+  --f-display: "Cormorant Garamond", "Cormorant", Georgia, "Times New Roman", serif;
+  --f-body: "Jost", "Futura", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0E0C0A; --surface: #17130F; --raised: #1D1813; --fg: #E9E2D6; --muted: #A99B89; --line: #3A3129;
+    --copper: #C99A6D; --copper-ink: #D8AF86; --copper-soft: #33271C; --hero-bg: #14110E;
+    --ok: #A6B26E; --ok-soft: #262A18; --warn: #D9B25A; --warn-soft: #2E2512; --bad: #DE8C6E; --bad-soft: #321A12;
+    --hatch: #6F6457; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0E0C0A; --surface: #17130F; --raised: #1D1813; --fg: #E9E2D6; --muted: #A99B89; --line: #3A3129;
+  --copper: #C99A6D; --copper-ink: #D8AF86; --copper-soft: #33271C; --hero-bg: #14110E;
+  --ok: #A6B26E; --ok-soft: #262A18; --warn: #D9B25A; --warn-soft: #2E2512; --bad: #DE8C6E; --bad-soft: #321A12;
+  --hatch: #6F6457; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--f-body); font-weight: 300; font-size: 16px; line-height: 1.55; }
+img { max-width: 100%; display: block; }
+.wrap { max-width: 1020px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--f-display); font-weight: 300; text-wrap: balance; margin: 0; letter-spacing: 0.005em; }
+h2 { font-size: clamp(30px, 4.4vw, 42px); line-height: 1.08; }
+h3 { font-size: 24px; line-height: 1.15; font-weight: 400; }
+p { margin: 0; }
+b, strong { font-weight: 500; }
+.eyebrow { font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--copper-ink); font-weight: 500; }
+.lede { color: var(--muted); max-width: 68ch; }
+.num { font-variant-numeric: tabular-nums; }
+a { color: var(--copper-ink); }
+:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
+code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 0.86em; background: var(--surface); padding: 1px 5px; border-radius: 3px; }
+
+/* hero */
+.hero { background: var(--hero-bg); color: var(--hero-fg); }
+.hero .wrap { padding-block: 44px 40px; display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 36px; align-items: end; }
+.hero .eyebrow { color: var(--hero-copper); }
+.hero h1 { font-size: clamp(44px, 7.4vw, 82px); line-height: 0.98; margin-top: 14px; }
+.hero h1 em { font-style: italic; color: var(--hero-copper); }
+.hero .sub { margin-top: 18px; max-width: 54ch; color: #C9BFAF; }
+.arc { position: relative; width: 100%; max-width: 340px; justify-self: end; aspect-ratio: 3 / 4; background: #241D16; border-radius: 50% 50% 0 0 / 37.5% 37.5% 0 0; display: grid; place-items: center; text-align: center; padding: 22% 12% 12%; overflow: hidden; }
+.arc::after { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(90deg, rgba(233,226,214,0.07) 0 1px, transparent 1px 22px); pointer-events: none; }
+.arc .big { font-family: var(--f-display); font-size: clamp(64px, 9vw, 104px); line-height: 0.9; color: var(--hero-copper); font-weight: 300; }
+.arc .cap { font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: #C9BFAF; margin-top: 10px; }
+.arc .small { font-family: var(--f-display); font-style: italic; font-size: 20px; margin-top: 14px; color: var(--hero-fg); }
+.tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: #2E261E; border-top: 1px solid #2E261E; }
+.tile { background: var(--hero-bg); padding: 18px 18px 20px; display: grid; gap: 4px; align-content: start; }
+.tile .v { font-family: var(--f-display); font-size: 32px; line-height: 1; color: var(--hero-fg); }
+.tile .k { font-size: 13px; color: #B5AA99; }
+.tile .tag { justify-self: start; margin-top: 6px; }
+
+/* rail */
+.rail { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); }
+.rail .wrap { display: flex; gap: 6px; overflow-x: auto; padding-block: 10px; scrollbar-width: none; }
+.rail a { flex: none; font-size: 13px; text-decoration: none; color: var(--muted); padding: 6px 12px; border-radius: 999px; border: 1px solid transparent; }
+.rail a:hover { color: var(--fg); border-color: var(--line); }
+.rail a.key { color: var(--copper-ink); border-color: var(--copper); font-weight: 500; }
+
+section { padding-block: 56px 8px; scroll-margin-top: 60px; }
+.sec-head { display: grid; gap: 10px; margin-bottom: 26px; }
+.sub-h { font-size: 22px; margin: 30px 0 12px; }
+
+/* tags */
+.tag { display: inline-flex; align-items: center; gap: 5px; font-size: 11px; font-weight: 500; letter-spacing: 0.04em; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.tag::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.t-ok { color: var(--ok); background: var(--ok-soft); }
+.t-warn { color: var(--warn); background: var(--warn-soft); }
+.t-bad { color: var(--bad); background: var(--bad-soft); }
+.t-cu { color: var(--copper-ink); background: var(--copper-soft); }
+.lbl { font-size: 11.5px; color: var(--muted); font-style: italic; white-space: nowrap; }
+p.lbl, figcaption.lbl, .change .lbl { white-space: normal; }
+
+/* status board */
+.board { display: grid; gap: 0; border-top: 1px solid var(--line); }
+.row { display: grid; grid-template-columns: 150px minmax(0, 1fr) auto; gap: 16px; padding: 13px 4px; border-bottom: 1px solid var(--line); align-items: start; }
+.row .w { font-weight: 500; font-size: 14.5px; }
+.row .d { font-size: 14.5px; }
+.row .d small { display: block; color: var(--muted); font-size: 12.5px; margin-top: 2px; }
+.callout { margin-top: 22px; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 14px; align-items: start; background: var(--surface); border-radius: 6px; padding: 16px 18px; font-size: 15px; }
+.callout .ico { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--warn-soft); color: var(--warn); font-weight: 600; font-size: 14px; }
+.callout.good .ico { background: var(--ok-soft); color: var(--ok); }
+
+/* findings */
+.changes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.change { background: var(--surface); padding: 18px; border-radius: 6px; display: grid; gap: 8px; align-content: start; }
+.change .h { font-family: var(--f-display); font-size: 22px; line-height: 1.15; font-weight: 400; }
+.change p { font-size: 14.5px; color: var(--muted); }
+
+/* calendar */
+.cal-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; }
+.month h3 { margin-bottom: 8px; font-size: 21px; }
+.grid7 { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; }
+.grid7 .wd { font-size: 10.5px; color: var(--muted); text-align: center; padding-bottom: 3px; letter-spacing: 0.08em; }
+.day { aspect-ratio: 1 / 0.9; border-radius: 3px; background: var(--surface); position: relative; font-size: 11px; padding: 2px 4px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.day.blank { background: transparent; }
+.day.ask { background: repeating-linear-gradient(135deg, var(--hatch) 0 1.5px, transparent 1.5px 6px), var(--surface); color: var(--fg); }
+.day.sold { background: var(--copper); color: #fff; font-weight: 500; }
+.day.peak { box-shadow: inset 0 -3px 0 var(--copper); }
+.day.sale::after { content: ""; position: absolute; left: 3px; right: 3px; top: 1px; height: 2px; background: var(--ok); border-radius: 1px; }
+:root[data-theme="dark"] .day.sold { color: #14110E; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .day.sold { color: #14110E; } }
+.legend { display: flex; flex-wrap: wrap; gap: 12px 20px; margin-top: 16px; font-size: 13px; color: var(--muted); }
+.legend span { display: inline-flex; align-items: center; gap: 7px; }
+.sw { width: 16px; height: 13px; border-radius: 3px; display: inline-block; background: var(--surface); position: relative; }
+.sw.ask { background: repeating-linear-gradient(135deg, var(--hatch) 0 1.5px, transparent 1.5px 6px), var(--surface); }
+.sw.sold { background: var(--copper); }
+.sw.peak { box-shadow: inset 0 -3px 0 var(--copper); }
+.sw.sale::after { content: ""; position: absolute; left: 2px; right: 2px; top: 1px; height: 2px; background: var(--ok); }
+
+/* tables */
+.scroll-x { overflow-x: auto; }
+.tbl { width: 100%; border-collapse: collapse; font-size: 14px; }
+.tbl th { text-align: left; font-weight: 500; font-size: 12px; letter-spacing: 0.05em; color: var(--muted); text-transform: uppercase; padding: 8px 10px 8px 0; border-bottom: 1px solid var(--line); vertical-align: bottom; }
+.tbl td { padding: 10px 10px 10px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.tbl td small { display: block; font-size: 12px; color: var(--muted); }
+.tbl td.n { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.tbl tr.tot td { border-top: 1.5px solid var(--fg); font-weight: 500; }
+.tbl .hl { background: var(--copper-soft); }
+
+/* offer */
+.offer { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.msg { border: 1px solid var(--line); border-radius: 8px; padding: 20px; display: grid; gap: 8px; align-content: start; background: var(--raised); }
+.msg .k { font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--copper-ink); font-weight: 600; }
+.msg .t { font-family: var(--f-display); font-style: italic; font-size: 30px; line-height: 1.05; }
+.msg p { font-size: 14.5px; color: var(--muted); }
+.flow { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin-top: 18px; }
+.node { position: relative; padding-right: 14px; }
+.node .box { background: var(--surface); border-radius: 6px; padding: 14px; min-height: 108px; display: grid; gap: 4px; align-content: start; }
+.node .box b { font-size: 14.5px; }
+.node .box span { font-size: 13px; color: var(--muted); line-height: 1.4; }
+.node:not(:last-child)::after { content: ""; position: absolute; right: 2px; top: 48px; width: 9px; height: 9px; border-top: 1.5px solid var(--copper); border-right: 1.5px solid var(--copper); transform: rotate(45deg); }
+
+/* decisions */
+.decs { display: grid; gap: 14px; }
+.dec { border: 1px solid var(--line); border-radius: 8px; background: var(--raised); padding: 18px; display: grid; gap: 10px; }
+.dec-top { display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; }
+.dec-top .n { font-size: 12px; color: var(--copper-ink); font-weight: 600; letter-spacing: 0.08em; }
+.dec-top h3 { flex: 1 1 260px; font-size: 22px; }
+.opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; }
+.opt { border: 1px solid var(--line); border-radius: 6px; padding: 11px 13px; font-size: 13.5px; color: var(--muted); line-height: 1.45; background: var(--bg); }
+.opt b { color: var(--fg); display: block; margin-bottom: 2px; }
+.opt.rec { border-color: var(--copper); background: var(--copper-soft); color: var(--fg); }
+.opt.rec b::after { content: "  · recomendada"; font-size: 10.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--copper-ink); font-weight: 600; }
+.dec .why { font-size: 14px; color: var(--muted); }
+
+/* phases */
+.phases { display: grid; gap: 10px; margin-top: 8px; }
+.ph { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 14px; align-items: center; font-size: 14px; }
+.ph .lab b { display: block; }
+.ph .lab small { color: var(--muted); font-size: 12px; }
+.ph .track { display: flex; height: 30px; align-items: stretch; }
+.ph .rt { background: var(--copper); border-radius: 4px 0 0 4px; }
+.ph .pr { background: var(--copper-soft); border: 1px solid var(--copper); border-left: 0; border-radius: 0 4px 4px 0; }
+.ph .zero { border: 1px dashed var(--line); border-radius: 4px; width: 100%; display: flex; align-items: center; padding-left: 10px; font-size: 12.5px; color: var(--muted); }
+.ph .val { align-self: center; padding-left: 10px; font-size: 13px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.sw.rt { background: var(--copper); } .sw.pr { background: var(--copper-soft); border: 1px solid var(--copper); }
+
+/* lines */
+.lines { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.line { background: var(--surface); border-radius: 8px; padding: 18px; display: grid; gap: 8px; align-content: start; }
+.line .top { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+.line h3 { font-size: 23px; }
+.line p, .line li { font-size: 14px; color: var(--muted); }
+.line ul { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
+.line .money { font-family: var(--f-display); font-size: 26px; line-height: 1; color: var(--copper-ink); }
+
+/* creatives */
+.cre { display: grid; gap: 18px; }
+.cre figure { margin: 0; display: grid; gap: 8px; }
+.cre figcaption { font-size: 13.5px; color: var(--muted); }
+.cre figcaption b { color: var(--fg); }
+.cre img { border-radius: 6px; width: 100%; height: auto; background: var(--surface); }
+.cre .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+
+/* checklist */
+.checks { display: grid; border-top: 1px solid var(--line); }
+.chk { display: grid; grid-template-columns: 26px minmax(0, 1fr) auto; gap: 12px; padding: 12px 4px; border-bottom: 1px solid var(--line); align-items: start; }
+.chk .box { width: 18px; height: 18px; border: 1.5px solid var(--line); border-radius: 4px; margin-top: 3px; display: grid; place-items: center; font-size: 12px; }
+.chk.done .box { background: var(--ok); border-color: var(--ok); color: #fff; }
+.chk .t { font-size: 15px; }
+.chk .s { font-size: 13px; color: var(--muted); margin-top: 2px; }
+.chk .m { text-align: right; font-size: 13px; color: var(--muted); white-space: nowrap; }
+.chk .m b { display: block; color: var(--fg); }
+
+/* people */
+.people { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.who { background: var(--surface); border-radius: 6px; padding: 16px; display: grid; gap: 8px; align-content: start; }
+.who h3 { font-size: 22px; }
+.who ol, .who ul { margin: 0; padding-left: 18px; font-size: 13.5px; color: var(--muted); display: grid; gap: 4px; }
+
+/* timeline */
+.tl { position: relative; display: grid; padding-left: 26px; }
+.tl::before { content: ""; position: absolute; left: 7px; top: 8px; bottom: 8px; width: 1.5px; background: var(--line); }
+.ti { position: relative; padding: 0 0 18px; display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 14px; }
+.ti::before { content: ""; position: absolute; left: -24px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--bg); border: 2px solid var(--line); }
+.ti.gate::before { border-color: var(--bad); }
+.ti.hot::before { border-color: var(--copper); background: var(--copper); }
+.ti .d { font-size: 13px; font-weight: 500; color: var(--copper-ink); font-variant-numeric: tabular-nums; }
+.ti .w { font-size: 15px; }
+.ti .w small { display: block; color: var(--muted); font-size: 13px; }
+
+pre.sheet { background: var(--surface); border-radius: 6px; padding: 14px 16px; font-size: 12.5px; line-height: 1.6; overflow-x: auto; margin: 0; }
+footer { margin-top: 64px; border-top: 1px solid var(--line); padding-block: 26px 48px; font-size: 13px; color: var(--muted); display: grid; gap: 8px; }
+
+@media (max-width: 860px) {
+  .hero .wrap { grid-template-columns: 1fr; }
+  .arc { justify-self: start; max-width: 260px; }
+  .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .changes, .people { grid-template-columns: 1fr 1fr; }
+  .cal-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .flow { grid-template-columns: 1fr 1fr; row-gap: 14px; }
+  .node:nth-child(2)::after { display: none; }
+}
+@media (max-width: 620px) {
+  .changes, .offer, .lines, .people, .cre .pair { grid-template-columns: 1fr; }
+  .cal-row { grid-template-columns: 1fr 1fr; gap: 14px; }
+  .flow { grid-template-columns: 1fr; }
+  .node::after { display: none; }
+  .row { grid-template-columns: 1fr; gap: 4px; }
+  .row .tag { justify-self: start; }
+  .ph { grid-template-columns: 1fr; gap: 4px; }
+  .ti { grid-template-columns: 1fr; gap: 2px; }
+  .chk { grid-template-columns: 26px minmax(0, 1fr); }
+  .chk .m { grid-column: 2; text-align: left; }
+  .tbl { min-width: 560px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">La Chamana · la campaña · V1.0 · estado al martes 8-dic-2026</p>
+      <h1>Summer <em>in</em> Tulum</h1>
+      <p class="sub">La sucesora de Black Friday. Grupos de hasta 16 de Estados Unidos y Canadá que compran para sí mismos, en inglés, del 2-dic al 10-ene. Está armada entera en borrador. Esta página cuenta qué medimos, qué se vende, qué falta decidir, cómo se gasta la plata y qué tiene que pasar para prenderla.</p>
+    </div>
+    <div class="arc" aria-label="4 de 120 noches vendidas entre el 2 de diciembre y el 31 de marzo">
+      <div>
+        <div class="big num">4<span style="font-size:.45em">/120</span></div>
+        <div class="cap">noches vendidas · dic → mar</div>
+        <div class="small">La casa, vacía en las fiestas.</div>
+      </div>
+    </div>
+  </div>
+  <div class="tiles">
+    <div class="tile"><span class="v num">12</span><span class="k">noches reservadas es el objetivo · piso 3 · techo 22</span><span class="tag t-cu">objetivo del plan</span></div>
+    <div class="tile"><span class="v">2-dic → 10-ene</span><span class="k">venta y pauta · estadías hasta el 31-mar</span><span class="tag t-cu">40 días</span></div>
+    <div class="tile"><span class="v num">USD 3.900</span><span class="k">tope: Meta 3.500 + Google 400</span><span class="tag t-warn">propuesto · se confirma al prender</span></div>
+    <div class="tile"><span class="v num">0</span><span class="k">gastado en Summer · nada prendido todavía</span><span class="tag t-bad">falta el Gate M</span></div>
+  </div>
+</header>
+
+<nav class="rail" aria-label="Secciones">
+  <div class="wrap">
+    <a href="#hoy" class="key">Hoy</a>
+    <a href="#medimos">Lo que medimos</a>
+    <a href="#oferta">La oferta</a>
+    <a href="#decisiones" class="key">Decisiones</a>
+    <a href="#fases">Fases y plata</a>
+    <a href="#lineas">Líneas</a>
+    <a href="#creativos">Creativos</a>
+    <a href="#medicion">Medición</a>
+    <a href="#quien" class="key">Quién hace qué</a>
+    <a href="#falsador">Cómo se juzga</a>
+  </div>
+</nav>
+
+<main>
+<!-- HOY -->
+<section id="hoy" class="wrap">
+  <div class="sec-head">
+    <p class="eyebrow">Dónde está hoy · martes 8-dic, mediodía</p>
+    <h2>Armada entera. Prendida, nada.</h2>
+    <p class="lede">El plan se aprobó el 2-dic y todas las piezas quedaron en borrador el 4-dic. La idea era arrancar el lunes 7. No arrancó, porque faltan las seis decisiones y la medición. Esto es lo que se ve hoy, línea por línea.</p>
+  </div>
+  <div class="board">
+    <div class="row"><span class="w">Plan</span><span class="d">Aprobado por Boris el 2-dic. Objetivo, fases, presupuesto y falsadores escritos.</span><span class="tag t-ok">hecho</span></div>
+    <div class="row"><span class="w">Piezas</span><span class="d">Página, 6 creativos, 98 DMs, email, guion de Iru, paquete de Meta, Google y tablero, todo en borrador desde el 4-dic.<small>Nada publicado, enviado, creado en Meta ni gastado.</small></span><span class="tag t-ok">hecho</span></div>
+    <div class="row"><span class="w">Las seis decisiones</span><span class="d">D-1202-01 a 06: siguen abiertas. Vencían el lunes 7.<small>observado 8-dic · registro de decisiones abiertas</small></span><span class="tag t-bad">vencidas</span></div>
+    <div class="row"><span class="w">Píxel de Meta</span><span class="d">Sin asignar a la cuenta publicitaria: 0 conjuntos de datos.<small>observado 8-dic, 12:00 · Meta, sólo lectura</small></span><span class="tag t-bad">bloquea la pauta</span></div>
+    <div class="row"><span class="w">GA4 / GTM</span><span class="d">Sin recibo de que los eventos de la página lleguen a GA4.<small>desconocido · no hay conector a GTM; lo confirma la prueba</small></span><span class="tag t-bad">bloquea la pauta</span></div>
+    <div class="row"><span class="w">Meta, la campaña</span><span class="d">Summer no existe todavía en la cuenta. Black Friday terminó el 2-dic a la 01:59 y no gastó nada después.<small>observado 8-dic · los conjuntos de BF figuran «activos» pero vencidos</small></span><span class="tag t-warn">esperando</span></div>
+    <div class="row"><span class="w">La página</span><span class="d">Lista en borrador (V1.1). No está subida a Shopify.<small>observado · el script de publicación nunca corrió</small></span><span class="tag t-warn">esperando</span></div>
+    <div class="row"><span class="w">Email, ola 1</span><span class="d">Planeada para el lunes 7 a las 10:00 NY. No salió: falta instanciar la campaña en el cockpit.<small>observado 8-dic · ninguna corrida en el worker en 48 h</small></span><span class="tag t-warn">atrasada</span></div>
+    <div class="row"><span class="w">DMs de Summer</span><span class="d">98 mensajes reescritos en 7 colas. Esperan que se apruebe el texto.<small>El escritorio de Bianca tiene además 76 de otros rieles (recarga del 7-dic).</small></span><span class="tag t-warn">esperando</span></div>
+    <div class="row"><span class="w">Grupos de fiestas</span><span class="d">Meta de la semana: cerrar uno antes del miércoles 9.<small>desconocido · no se volvió a leer Cloudbeds ni el CRM desde el 4-dic</small></span><span class="tag t-cu">Iru</span></div>
+  </div>
+  <div class="callout">
+    <span class="ico">!</span>
+    <p><b>Cada día sin decisiones es un día menos de fiestas.</b> La pauta no prende sin el Gate M (píxel + GA4 + página + prueba de reserva), y el Gate M necesita la lista de precios (D-1202-01). Los que compran las fiestas reservan con unos 11 días de anticipación (mediana, n = 7). El primer juicio sigue siendo el viernes 18.</p>
+  </div>
+</section>
+
+<!-- MEDIMOS -->
+<section id="medimos" class="wrap">
+  <div class="sec-head">
+    <p class="eyebrow">Lo que medimos el 2-dic · sólo lectura</p>
+    <h2>La casa está vacía, y cinco grupos ya pidieron las fiestas.</h2>
+    <p class="lede">Antes de escribir una línea leímos Cloudbeds, el CRM, Meta, Google, GA4 y el worker. Cuatro cosas cambiaron la campaña.</p>
+  </div>
+
+  <div class="cal-row" id="cal"></div>
+  <div class="legend">
+    <span><i class="sw sold"></i>reservada (24–28 feb, la única)</span>
+    <span><i class="sw ask"></i>noches que piden los grupos de fiestas, que se pisan entre sí</span>
+    <span><i class="sw peak"></i>pico de temporada (20-dic → 12-ene)</span>
+    <span><i class="sw sale"></i>ventana de venta y pauta</span>
+  </div>
+  <p class="lbl" style="margin-top:8px">observado 2-dic · Cloudbeds · releído el 4-dic por el tablero, sin reservas nuevas</p>
+
+  <div class="changes" style="margin-top:28px">
+    <div class="change"><span class="h">84 noches vacías seguidas</span><p>Del 2-dic al 23-feb, Navidad y Año Nuevo incluidos. Después, 32 noches libres más hasta el 31-mar. De 120 noches, hay 4 vendidas.</p><span class="lbl">observado 2-dic · Cloudbeds</span></div>
+    <div class="change"><span class="h">Cinco grupos pidiendo lo mismo</span><p>Cinco grupos de fiestas abiertos, unos USD 265k de potencial según el CRM. Llegaron todos por property managers, vía WhatsApp, y las fechas se pisan entre sí. <b>Es la palanca más cercana a una venta, más que la pauta.</b></p><span class="lbl">observado 2-dic · CRM</span></div>
+    <div class="change"><span class="h">Tres listas de precios</span><p>Cloudbeds y la herramienta pública cobran distinto en casi todos los tramos. Sin una sola lista no hay cotización coherente para nadie.</p><span class="lbl">observado 2-dic · conversión MXN → USD estimada</span></div>
+    <div class="change"><span class="h">Meta no podía medir</span><p>El píxel nunca se asignó a la cuenta. GA4 no recibió nunca un evento propio. En BF no supimos qué movió la campaña.</p><span class="lbl">observado 2-dic, de nuevo el 8-dic</span></div>
+    <div class="change"><span class="h">Las conversaciones engañan</span><p>«A amplia» dio 15 conversaciones de Instagram y <b>0 consultas reales</b>. Por eso esta vez la pauta se optimiza al toque en «Hold» o en WhatsApp.</p><span class="lbl">observado · planilla de Bianca, 19-oct</span></div>
+    <div class="change"><span class="h">Google, chico pero real</span><p>Las dos campañas Exacto gastaron USD 228 en 30 días: 64 clics y 1 formulario, que llegó desde «tulum villa rentals». Es gente que ya está buscando.</p><span class="lbl">observado 2-dic · Google Ads</span></div>
+  </div>
+
+  <h3 class="sub-h">Lo que cobra cada lista (USD por noche, la casa entera)</h3>
+  <div class="scroll-x">
+    <table class="tbl">
+      <thead><tr><th>Tramo</th><th>Cloudbeds hoy</th><th>Herramienta pública</th><th></th></tr></thead>
+      <tbody>
+        <tr><td>2-dic → 19/21-dic</td><td class="n">~3.000</td><td class="n">4.599</td><td><small>estimado (Cloudbeds cobra en MXN)</small></td></tr>
+        <tr class="hl"><td>Pico, 20/22-dic → 12-ene</td><td class="n">~7.000</td><td class="n">5.999</td><td><small>el pico arranca el 22 en Cloudbeds y el 20 en la herramienta</small></td></tr>
+        <tr><td>13 → 31-ene</td><td class="n">4.200</td><td class="n">4.200</td><td><small>el único tramo que coincide</small></td></tr>
+        <tr><td>feb → mar (sin Semana Santa)</td><td class="n">4.200</td><td class="n">5.399</td><td><small></small></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="lbl" style="margin-top:8px">Hasta que se cierre D-1202-01, Iru cotiza lo que cobra Cloudbeds, porque es lo que cobra el motor si alguien aprieta Reserve. A quien ya recibió una cifra, se le sostiene.</p>
+</section>
+
+<!-- OFERTA -->
+<section id="oferta" class="wrap">
+  <div class="sec-head">
+    <p class="eyebrow">Qué se vende · propuesta, pendiente de D-1202-02 a 05</p>
+    <h2>Dos mensajes, y un paso antes de pagar.</h2>
+    <p class="lede">Black Friday pedía el 100 % al reservar. El forense lo nombra como la causa más probable de que no vendiera. Esta vez hay un paso intermedio: la persona deja sus fechas, Iru confirma y recién entonces se habla de seña.</p>
+  </div>
+  <div class="offer">
+    <div class="msg"><span class="k">Último momento · 20-dic → 12-ene</span><span class="t">The holidays, in the house.</span><p>Se vende sobre todo por conversación (Iru y los property managers) y por retargeting a quien ya conoce la casa. Sin descuento en las fiestas.</p></div>
+    <div class="msg"><span class="k">Planificadores · 13-ene → 31-mar</span><span class="t">A summer in January.</span><p>Es lo que vende la pauta fría: el verano que no tienen en EE.UU. y Canadá. Febrero y marzo, con tiempo para organizar al grupo.</p></div>
+  </div>
+  <div class="flow">
+    <div class="node"><div class="box"><b>1 · Ve la casa</b><span>Anuncio, Google, email o DM. Llega a <code>lachamana.com/summer</code>.</span></div></div>
+    <div class="node"><div class="box"><b>2 · Deja sus fechas</b><span>«Send your dates»: WhatsApp o email con fechas, tamaño del grupo y ocasión ya escritos.</span></div></div>
+    <div class="node"><div class="box"><b>3 · Iru confirma</b><span>En menos de 2 horas, de 9 a 21 en Tulum. Si D-1202-04 dice que sí, guarda las fechas 48 h.</span></div></div>
+    <div class="node"><div class="box"><b>4 · Seña y reserva</b><span>Propuesta: 30 % para confirmar y el saldo 15 días antes. Si llegan en menos de 15 días, el total.</span></div></div>
+  </div>
+  <div class="callout good" style="margin-top:18px">
+    <span class="ico">✓</span>
+    <p><b>Lo que nunca cambia:</b> la casa entera, mínimo 3 noches, hasta 16 personas. Chef, beach club y sound healing, a pedido. Sin precio en anuncios, DMs ni emails. El precio en la página es una excepción que decide Boris (D-1202-03).</p>
+  </div>
+</section>
+
+<!-- DECISIONES -->
+<section id="decisiones" class="wrap">
+  <div class="sec-head">
+    <p class="eyebrow">Las seis decisiones · las toma Boris · vencían el lunes 7</p>
+    <h2>Todo está armado sobre la opción recomendada.</h2>
+    <p class="lede">Cada pieza tiene interruptores: si Boris elige otra opción, se cambia el interruptor y se vuelve a armar. No hay que reescribir nada. Mientras no estén cerradas, nada sale.</p>
+  </div>
+  <div class="decs">
+    <div class="dec">
+      <div class="dec-top"><span class="n">D-1202-01</span><h3>Una sola lista de precios</h3><span class="tag t-bad">destraba todo lo demás</span></div>
+      <div class="opts">
+        <div class="opt"><b>A · Manda Cloudbeds</b>La herramienta pública se alinea a lo que cobra hoy el motor.</div>
+        <div class="opt rec"><b>B · Manda el tarifario de Iru</b>El del 27-sep, e Iru lo carga en Cloudbeds. Antes, confirma dos números: el pico (5.999 o 7.000) y feb–mar (5.399 o 4.200).</div>
+        <div class="opt"><b>C · Una lista nueva</b>Sólo para dic–mar.</div>
+      </div>
+    </div>
+    <div class="dec">
+      <div class="dec-top"><span class="n">D-1202-02</span><h3>Qué se vende</h3></div>
+      <div class="opts">
+        <div class="opt rec"><b>A · Dos mensajes</b>Las fiestas, de último momento, y el verano de enero a marzo.</div>
+        <div class="opt"><b>B · Sólo enero → marzo</b></div>
+        <div class="opt"><b>C · Sólo los huecos de dic–ene</b></div>
+      </div>
+    </div>
+    <div class="dec">
+      <div class="dec-top"><span class="n">D-1202-03</span><h3>Precio en la página</h3><span class="tag t-warn">excepción a la ley de marca</span></div>
+      <div class="opts">
+        <div class="opt rec"><b>A · Sólo en la página</b>El total por estadía y por mes, nunca en un anuncio, un DM o un email. La excepción vence el 10-ene.</div>
+        <div class="opt"><b>B · Sin precio</b>El «Send your dates» devuelve la cifra en 2 h.</div>
+        <div class="opt"><b>C · También en el anuncio</b>En BF no ayudó.</div>
+      </div>
+      <p class="why">Por qué A: filtra antes de gastar horas de Iru. Las dos consultas reales de «A amplia» se cayeron al ver la tarifa.</p>
+    </div>
+    <div class="dec">
+      <div class="dec-top"><span class="n">D-1202-04</span><h3>Condiciones y paso intermedio</h3></div>
+      <div class="opts">
+        <div class="opt rec"><b>A · «Hold your dates»</b>Fechas guardadas 48 h sin cargo; Iru confirma en menos de 2 h. Seña del 30 % y saldo 15 días antes, que son las condiciones del rack. Un cambio de fecha dentro de la temporada.</div>
+        <div class="opt"><b>B · 50 % no reembolsable</b></div>
+        <div class="opt"><b>C · 100 % no reembolsable</b>Como BF.</div>
+      </div>
+    </div>
+    <div class="dec">
+      <div class="dec-top"><span class="n">D-1202-05</span><h3>El paquete y «¿hay descuento?»</h3></div>
+      <div class="opts">
+        <div class="opt rec"><b>A · La casa con desayuno</b>Chef, beach club y sound healing a la carta. A quien pida descuento: el 10 % por reservar con 60 días o más, fuera del pico, si Boris confirma que es real. En las fiestas, ninguno.</div>
+        <div class="opt"><b>B · Sólo la casa, con extras</b></div>
+        <div class="opt"><b>C · Paquete cerrado</b>Como BF.</div>
+      </div>
+    </div>
+    <div class="dec">
+      <div class="dec-top"><span class="n">D-1202-06</span><h3>Property managers en las fiestas</h3></div>
+      <div class="opts">
+        <div class="opt rec"><b>A · Adentro, sólo 20-dic → 12-ene</b>A tarifa neta: Iru les ofrece los huecos. De enero a marzo, venta directa.</div>
+        <div class="opt"><b>B · Afuera</b>Como en BF.</div>
+      </div>
+      <p class="why">Por qué A: los cinco grupos de fiestas llegaron por property managers. Para alguien que compra con 11 días de anticipación, ese es el canal que hay.</p>
+    </div>
+  </div>
+  <h3 class="sub-h">Y tres chicas que aparecieron al revisar el copy</h3>
+  <div class="board">
+    <div class="row"><span class="w">El botón</span><span class="d">La ley de marca sólo admite «Reserve» o «Connect», y la página dice «Send your dates». El revisor de copy recomienda «Connect» en el botón y «Send your dates» en la línea de abajo.</span><span class="tag t-cu">Boris</span></div>
+    <div class="row"><span class="w">«Menos de 2 horas»</span><span class="d">Lo prometen la página y los anuncios. Iru tiene que confirmar que se puede cumplir el 24, el 25 y el 31-dic y el 1-ene.</span><span class="tag t-cu">Iru</span></div>
+    <div class="row"><span class="w">La música</span><span class="d">Los videos salen mudos. Bianca agrega una pista de la biblioteca de Meta al cargarlos, o Boris nombra un archivo con licencia.</span><span class="tag t-cu">Bianca · Boris</span></div>
+  </div>
+</section>
+
+<!-- FASES -->
+<section id="fases" class="wrap">
+  <div class="sec-head">
+    <p class="eyebrow">La curva · plata de Meta por fase (USD)</p>
+    <h2>Primero medir. Después, de lo tibio a lo frío.</h2>
+    <p class="lede">En Meta no se gasta un peso hasta pasar el Gate M. Arriba de cada fase va la regla que dice si se sube, se sostiene o se corta. Las fechas del plan ya se corrieron una vez (F1 iba a arrancar el lunes 7). La plata total no cambia: si F1 arranca más tarde, gasta menos días.</p>
+  </div>
+  <div class="legend" style="margin:0 0 14px"><span><i class="sw rt"></i>retargeting (quien ya conoce la casa)</span><span><i class="sw pr"></i>prospección (gente nueva)</span></div>
+  <div class="phases" id="phases"></div>
+  <div class="scroll-x" style="margin-top:26px">
+    <table class="tbl">
+      <thead><tr><th>Fase</th><th>Fechas</th><th>Qué prende</th><th>USD/día</th><th>Subtotal</th><th>Regla</th></tr></thead>
+      <tbody>
+        <tr><td>F0 · Medir y armar</td><td class="n">2 → 6-dic</td><td>Iru y los grupos de fiestas · precios · píxel · página en borrador · Meta en pausa<small>se estiró: sigue abierta el 8-dic</small></td><td class="n">0</td><td class="n">0</td><td>Gate M</td></tr>
+        <tr><td>F1 · Tibio + fiestas</td><td class="n">7 → 18-dic</td><td>Retargeting «The holidays» y «Summer» · prospección de prueba en 3 grupos · Google</td><td class="n">25 + 60</td><td class="n">~1.020</td><td>Vie 11: se corta el grupo que gastó USD 150 sin dejar fechas; sube 30 % el que tiene 2</td></tr>
+        <tr><td>F2a · Navidad</td><td class="n">19 → 25-dic</td><td>Retargeting al último momento; prospección baja</td><td class="n">25 + 35</td><td class="n">~420</td><td>Falsador 1, vie 18</td></tr>
+        <tr><td>F2b · Fin de año</td><td class="n">26-dic → 1-ene</td><td>Prospección «Summer» a fondo: después de Navidad la pauta está más barata y la gente planea</td><td class="n">25 + 100</td><td class="n">~875</td><td>Lectura diaria</td></tr>
+        <tr><td>F3 · Febrero–marzo</td><td class="n">2 → 10-ene</td><td>Todo a «February, the whole house» · última ola de email</td><td class="n">30 + 100</td><td class="n">~1.170</td><td>Falsador 2, dom 10</td></tr>
+        <tr class="tot"><td>Meta</td><td></td><td>Tope duro de la cuenta: USD 3.500 ≈ ARS 5,41 M</td><td></td><td class="n">~3.485</td><td></td></tr>
+        <tr><td>Google</td><td class="n">7-dic → 10-ene</td><td>Las dos Exacto, relanzadas</td><td class="n">10</td><td class="n">≤ 400</td><td>Vie 18: menos de 1 hold con USD 100 gastados → se apaga</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="lbl" style="margin-top:8px">estimado · tipo de cambio 1.545 ARS/USD, se recalcula el día de la carga · la cuenta factura en ARS</p>
+</section>
+
+<!-- LINEAS -->
+<section id="lineas" class="wrap">
+  <div class="sec-head">
+    <p class="eyebrow">Las líneas · por dónde llega cada grupo</p>
+    <h2>Conversación, pauta y directo, al mismo tiempo.</h2>
+  </div>
+  <div class="lines">
+    <div class="line">
+      <div class="top"><h3>Conversaciones · Iru</h3><span class="tag t-cu">desde ya</span></div>
+      <p>Los cinco grupos de fiestas, en orden de noches. El objetivo es cerrar <b>uno</b> antes del miércoles 9 y avisar a los demás el mismo día, con otra fecha.</p>
+      <ul><li>Guion con la oferta en una línea, ES y EN.</li><li>La respuesta a «¿hay descuento?».</li><li>Cada pedido de fechas va a Pipeline con la campaña, y siempre se pregunta de dónde nos conoció.</li><li>Hay un «Won» en el CRM que no está en Cloudbeds: hay que verificarlo.</li></ul>
+    </div>
+    <div class="line">
+      <div class="top"><h3>Meta</h3><span class="money num">USD 3.500</span></div>
+      <p>Dos campañas, creadas en pausa. Las activa Boris con un «prendé».</p>
+      <ul><li><b>Prospección</b>, optimizada a «Contact» (el toque en Hold o en WhatsApp): Familia US 35–65, Celebración US 30–55, Canadá 35–65 (Toronto, Vancouver, Montreal, Calgary).</li><li><b>Retargeting</b> a visitas de la página: quien interactuó con Instagram, la página de Facebook y quien vio los videos.</li><li>Edades con límite duro, sin Audience Network. Termina sola el 10-ene.</li><li>Regla de respaldo: si a las 72 h un grupo gastó menos de la mitad, pasa a visitas.</li></ul>
+    </div>
+    <div class="line">
+      <div class="top"><h3>Google</h3><span class="money num">USD 400</span></div>
+      <p>Las dos Exacto de octubre, relanzadas a USD 10 por día hacia la página nueva. Es la única línea que encuentra a quien ya está buscando la semana en que la casa está vacía.</p>
+      <ul><li>Dos titulares nuevos: «Your dates, the whole house» · «A summer in January, in Tulum».</li><li>Se juzgan el 18-dic, en holds y no en clics.</li></ul>
+    </div>
+    <div class="line">
+      <div class="top"><h3>Email · Lara</h3><span class="tag t-warn">ola 1 atrasada</span></div>
+      <p>Unas 160 personas en 8 olas de hasta 20, siempre de lunes a viernes. Se excluyen las 21–25 de diciembre. Sólo a quien compra para su propio grupo: familias, líderes de retiro, mánagers de talento.</p>
+      <ul><li>Sin precio, sin condiciones, sin link en las dos primeras olas: la conversión es que respondan con fechas.</li><li>Asunto: «December to March, the whole house».</li><li>Sale desde el cockpit, en el worker. No depende de la Mac (la ola A de BF se perdió por eso).</li></ul>
+    </div>
+    <div class="line">
+      <div class="top"><h3>DMs · Bianca</h3><span class="tag t-warn">esperan el texto</span></div>
+      <p>Los 98 DMs de Black Friday que no salieron, reescritos para Summer en 7 colas: 89 en inglés y 9 en castellano. Sin precio, sin «!», con el link a la página.</p>
+      <ul><li>Bianca los manda a mano. Nada de la máquina toca Instagram.</li><li>Tope de 15 por día para toda la venture.</li></ul>
+    </div>
+    <div class="line">
+      <div class="top"><h3>La página</h3><span class="tag t-ok">lista en borrador</span></div>
+      <p><code>lachamana.com/pages/summer</code>: el video carga liviano (276 KB al abrir en iPhone) y tiene tres salidas, «Send your dates», «Reserve» y «Talk to us». Cada una dice quién responde y cuándo.</p>
+      <ul><li>Precio, condiciones y desayuno entran al armarla sólo si su decisión está tomada.</li><li>Va a Shopify en borrador y sale con el «publicá» de Boris.</li></ul>
+    </div>
+  </div>
+  <figure style="margin:22px 0 0">
+    <img src="assets/summer-in-tulum-2026/summer-hero-poster.jpg" alt="Primer cuadro del video de la página: la casa al sol" width="1400" height="732" loading="lazy" style="border-radius:6px">
+    <figcaption class="lbl" style="margin-top:6px">El primer cuadro del video de la página, lo que se ve antes de que cargue.</figcaption>
+  </figure>
+</section>
+
+<!-- CREATIVOS -->
+<section id="creativos" class="wrap">
+  <div class="sec-head">
+    <p class="eyebrow">Los seis creativos · familia «ya está resuelto»</p>
+    <h2>La casa, la mesa, el mar. Nadie sonriendo a cámara.</h2>
+    <p class="lede">Cuatro videos y dos imágenes fijas, armados con el material de diciembre-2025. No aparecen chicos en ninguna toma. Pasaron el revisor de copy y el anti-IA. Falta la revisión de marca antes de cargarlos en Meta.</p>
+  </div>
+  <div class="cre">
+    <figure><img src="assets/summer-in-tulum-2026/su-s1-arranged-sheet.jpg" alt="S1, seis cuadros: A summer in January, the courtyard every morning, a private chef dinner, a day at the beach club, a sound healing session, your summer in Tulum" width="1600" height="474" loading="lazy"><figcaption><b>S1 · «A summer in January.»</b> Video de 15 s, pauta fría, los tres grupos.</figcaption></figure>
+    <figure><img src="assets/summer-in-tulum-2026/su-s2-birthday-sheet.jpg" alt="S2, cuadros del video A birthday in February" width="1600" height="569" loading="lazy"><figcaption><b>S2 · «A birthday in February.»</b> Video de 16 s, sólo para el grupo de celebraciones. Hay que confirmar que un cumpleaños cuenta como reserva a tarifa por noche.</figcaption></figure>
+    <div class="pair">
+      <figure><img src="assets/summer-in-tulum-2026/su-s3-their-winter-4x5.jpg" alt="S3, imagen fija: Their winter. Your summer." width="720" height="900" loading="lazy"><figcaption><b>S3 · «Their winter. Your summer.»</b> Imagen fija, sólo para Canadá: el texto habla de hielo, y en Miami eso no aplica.</figcaption></figure>
+      <figure><img src="assets/summer-in-tulum-2026/su-s5-the-holidays-4x5.jpg" alt="S5, imagen fija: The holidays, in the house" width="720" height="900" loading="lazy"><figcaption><b>S5 · «The holidays, in the house.»</b> Imagen fija y story. Sólo para retargeting, hasta el 18-dic.</figcaption></figure>
+    </div>
+    <figure><img src="assets/summer-in-tulum-2026/su-s4-dates-sheet.jpg" alt="S4, cuadros del video Your dates" width="1600" height="948" loading="lazy"><figcaption><b>S4 · «Your dates.»</b> Video de 12 s para retargeting. Tiene una segunda versión, «Hold your dates», si D-1202-04 dice que sí.</figcaption></figure>
+    <figure><img src="assets/summer-in-tulum-2026/su-s6-february-sheet.jpg" alt="S6, cuadros del video February, the whole house" width="1600" height="711" loading="lazy"><figcaption><b>S6 · «February, the whole house.»</b> Video de 14 s para la última fase, del 2 al 10-ene.</figcaption></figure>
+  </div>
+</section>
+
+<!-- MEDICION -->
+<section id="medicion" class="wrap">
+  <div class="sec-head">
+    <p class="eyebrow">Gate M · sin esto, la pauta no prende</p>
+    <h2>Cinco recibos antes del primer peso.</h2>
+    <p class="lede">La primera lección del forense de BF: gastamos sin poder ver qué hacía la gente en la página. Ahora la regla está escrita. Cada recibo es una captura en la carpeta de la campaña.</p>
+  </div>
+  <div class="checks">
+    <div class="chk"><span class="box"></span><div><div class="t">El píxel, asignado a la cuenta publicitaria</div><div class="s">Hoy: 0 conjuntos de datos (8-dic). La cuenta no tiene un Business Manager dueño, así que puede hacer falta sumarla primero al negocio dueño del píxel. Los pasos están escritos.</div></div><div class="m"><b>Boris</b>10 min</div></div>
+    <div class="chk"><span class="box"></span><div><div class="t">GTM reenvía los eventos de la página a GA4</div><div class="s">Un disparador para los eventos <code>lc_*</code> y una etiqueta de evento de GA4. Después, «Hold» se marca como evento clave.</div></div><div class="m"><b>Boris</b>15 min</div></div>
+    <div class="chk done"><span class="box">✓</span><div><div class="t">Las tres salidas de la página son enlaces y disparan sus eventos</div><div class="s">Verificado el 4-dic en WebKit (iPhone) y en Chromium, en el borrador local.</div></div><div class="m"><b>El Chamán</b>hecho</div></div>
+    <div class="chk done"><span class="box">✓</span><div><div class="t">UTM por fuente, segmento, pieza y etapa</div><div class="s">Por ejemplo <code>utm_content=fam-s1-frio</code>. Están cargadas en todas las piezas.</div></div><div class="m"><b>El Chamán</b>hecho</div></div>
+    <div class="chk"><span class="box"></span><div><div class="t">Una reserva de prueba con 16 adultos, hasta la pantalla de pago</div><div class="s">Desde un teléfono y en inglés. Hay que capturar la cifra (tiene que coincidir con la página), los cargos por persona extra y que el evento aparezca en Meta y en GA4. Bianca, además, graba la página en su iPhone.</div></div><div class="m"><b>Iru · Bianca</b>con la página en borrador</div></div>
+  </div>
+  <h3 class="sub-h">La hoja de todos los días, a las 10:00 de Tulum</h3>
+  <p class="lede" style="margin-bottom:12px">Nueve líneas con su alarma. Nunca se mide en «conversaciones» ni en el ROAS de Meta: la unidad es el <b>hold con fechas y tamaño de grupo</b>. Si a las 10:00 nadie escribió la hoja, la escribe la próxima sesión que se abra, antes que cualquier otra cosa.</p>
+<pre class="sheet">0. Medición   conjuntos de datos · eventos lc_* en GA4 · Contact en el píxel    alarma: 0 con pauta prendida → se apaga
+1. Entrega    gasto de ayer vs. el diario · CPM                                  alarma: &lt; 70 % · CPM &gt; 60
+2. Atención   CTR de enlace por anuncio                                          alarma: &lt; 0,8 % con 2.000 impresiones
+3. Llegada    visitas ÷ clics · costo por visita · % iOS                          alarma: &lt; 55 %
+4. Intención  Hold · Reserve · WhatsApp por cada 100 visitas                      alarma: 0 holds con 300 visitas
+5. Holds      por canal: meta · google · email · dm · property manager · otro
+6. Cierre     reservas nuevas · noches · noches libres dic/ene/feb/mar
+7. Desgaste   frecuencia                                                         alarma: prospección &gt; 2,5
+8. Directo    emails · respuestas · DMs de Bianca · cola                          alarma: cola &lt; 50</pre>
+</section>
+
+<!-- QUIEN -->
+<section id="quien" class="wrap">
+  <div class="sec-head">
+    <p class="eyebrow">Quién hace qué · en el orden en que destraba</p>
+    <h2>Lo que falta es de personas, no de máquina.</h2>
+    <p class="lede">Todo lo que El Chamán podía armar está armado. Lo que sigue son decisiones y presses. Nada se publica, se envía ni se gasta sin el press de Boris. Meta se crea en pausa. Instagram lo toca sólo una persona.</p>
+  </div>
+  <div class="people">
+    <div class="who"><h3>Boris</h3><ol>
+      <li>Las seis decisiones, empezando por los precios.</li>
+      <li>El píxel y GTM.</li>
+      <li>La baja que pidió un destinatario de BF y los 3 rebotes.</li>
+      <li>Instanciar la campaña en el cockpit (retiros y familias).</li>
+      <li>Shopify: los archivos, el redirect <code>/summer</code>, el borrador y después «publicá».</li>
+      <li>Crear las dos campañas vacías en Meta, y después «prendé».</li>
+      <li>Relanzar Google.</li>
+    </ol></div>
+    <div class="who"><h3>Iru</h3><ol>
+      <li>Cerrar un grupo de fiestas antes del miércoles 9.</li>
+      <li>Confirmar los dos números de la lista y cargarlos en Cloudbeds.</li>
+      <li>Verificar el «Won» que no está en Cloudbeds.</li>
+      <li>Preguntar el origen de los dos pedidos que entraron el 1-dic.</li>
+      <li>Hacer la reserva de prueba con 16 adultos.</li>
+      <li>Confirmar si se puede responder en menos de 2 h en las fiestas.</li>
+    </ol></div>
+    <div class="who"><h3>Bianca</h3><ol>
+      <li>Los DMs con texto de BF no salen.</li>
+      <li>Mandar a mano los de Summer cuando se apruebe el texto.</li>
+      <li>Abrir la página en su iPhone y grabar la pantalla.</li>
+      <li>Poner la música en los videos al cargarlos.</li>
+    </ol></div>
+    <div class="who"><h3>El Chamán</h3><ul>
+      <li>Revisión de marca de la página, los creativos y los DMs, antes del primer link.</li>
+      <li>Cargar todo en Meta en pausa, en cuanto existan las campañas.</li>
+      <li>Los cuerpos del email, uno por persona.</li>
+      <li>La hoja de las 10:00 y el tablero.</li>
+      <li>El forense al cierre.</li>
+    </ul></div>
+  </div>
+</section>
+
+<!-- FALSADOR -->
+<section id="falsador" class="wrap">
+  <div class="sec-head">
+    <p class="eyebrow">Cómo se juzga · escrito antes de gastar</p>
+    <h2>Dos fechas en las que la campaña puede morir.</h2>
+  </div>
+  <div class="tl">
+    <div class="ti hot"><span class="d">mié 9-dic</span><span class="w">Un grupo de fiestas cerrado<small>Es la meta de Iru para esta semana. Si se cierra el más largo (22 noches), los otros cuatro quedan sin casa y hay que avisarles el mismo día.</small></span></div>
+    <div class="ti"><span class="d">vie 11-dic, 10:00</span><span class="w">Gate G1: primera lectura de la pauta<small>Se corta el grupo que gastó USD 150 sin dejar fechas, o el que paga más de USD 150 por contacto. Sube un 30 % el que tiene 2 holds.</small></span></div>
+    <div class="ti gate"><span class="d">vie 18-dic, 10:00</span><span class="w">Falsador 1<small>Si Meta y Google juntos traen menos de 3 holds con fechas y grupo, la prospección se corta a cero y quedan el retargeting, el directo y Google. Si para entonces no cerró ningún grupo de fiestas, se escribe por qué: precio, disponibilidad o respuesta.</small></span></div>
+    <div class="ti"><span class="d">21 → 25-dic</span><span class="w">Sin emails<small>Es la bandeja de Navidad. Sólo corre el retargeting.</small></span></div>
+    <div class="ti gate"><span class="d">dom 10-ene</span><span class="w">Falsador 2 y cierre<small>Con 0 reservas y menos de 5 holds en todas las líneas, la campaña se mata: forense y una fila de aprendizaje en la misma sentada. Con 1 reserva o 5 holds, sigue una vuelta de febrero–marzo sin pauta de fiestas.</small></span></div>
+  </div>
+  <div class="callout" style="margin-top:10px">
+    <span class="ico">◦</span>
+    <p><b>Objetivo:</b> 12 noches reservadas (unas 3 reservas) con fecha de creación entre el 2-dic y el 10-ene. El piso es 3 noches y el techo 22, que son las que faltan para el piso del plan V0.4. El indicador adelantado es tener 15 holds con fechas o más. Una reserva se atribuye por la UTM, por la fuente en Cloudbeds o por lo que la persona le dijo a Iru.</p>
+  </div>
+</section>
+</main>
+
+<footer class="wrap">
+  <span>Plan de récord: <code>vault/campaigns/summer-in-tulum-2026/plan-v1.0.md</code> (V1.0, aprobado el 2-dic) · <code>campaign.yaml</code> rev 2 · decisiones D-1202-01 a 06 en el registro de decisiones abiertas.</span>
+  <span>Fuentes: Cloudbeds, CRM, Meta, Google Ads, GA4 y el worker, leídos el 2-dic de 14:15 a 17:23 ART en sólo lectura · tablero el 4-dic · Meta y el registro de decisiones el 8-dic a las 12:00 ART.</span>
+  <span>Cada número dice si es observado, estimado o desconocido. «Desconocido» nunca es cero. Versión del equipo: sin nombres de clientes ni montos por persona.</span>
+</footer>
+
+<script>
+(function () {
+  // Calendar dic-2026 → mar-2027 · Monday-first
+  var months = [
+    { name: "Diciembre", y: 2026, m: 11 }, { name: "Enero", y: 2027, m: 0 },
+    { name: "Febrero", y: 2027, m: 1 }, { name: "Marzo", y: 2027, m: 2 }
+  ];
+  function key(y, m, d) { return y * 10000 + (m + 1) * 100 + d; }
+  var saleFrom = key(2026, 11, 2), saleTo = key(2027, 0, 10);
+  var peakFrom = key(2026, 11, 20), peakTo = key(2027, 0, 12);
+  var askFrom = key(2026, 11, 20), askTo = key(2027, 0, 10);
+  var soldFrom = key(2027, 1, 24), soldTo = key(2027, 1, 27);
+  var wd = ["L", "M", "M", "J", "V", "S", "D"];
+  var host = document.getElementById("cal");
+  months.forEach(function (mo) {
+    var el = document.createElement("div"); el.className = "month";
+    var h = document.createElement("h3"); h.textContent = mo.name + " " + mo.y; el.appendChild(h);
+    var g = document.createElement("div"); g.className = "grid7";
+    wd.forEach(function (w) { var s = document.createElement("div"); s.className = "wd"; s.textContent = w; g.appendChild(s); });
+    var first = (new Date(mo.y, mo.m, 1).getDay() + 6) % 7;
+    var days = new Date(mo.y, mo.m + 1, 0).getDate();
+    for (var i = 0; i < first; i++) { var b = document.createElement("div"); b.className = "day blank"; g.appendChild(b); }
+    for (var d = 1; d <= days; d++) {
+      var k = key(mo.y, mo.m, d), c = "day";
+      if (k >= soldFrom && k <= soldTo) c += " sold";
+      else if (k >= askFrom && k <= askTo) c += " ask";
+      if (k >= peakFrom && k <= peakTo) c += " peak";
+      if (k >= saleFrom && k <= saleTo) c += " sale";
+      var x = document.createElement("div"); x.className = c; x.textContent = d; g.appendChild(x);
+    }
+    el.appendChild(g); host.appendChild(el);
+  });
+
+  // Phase bars · width proportional to subtotal
+  var ph = [
+    { n: "F0 · Medir y armar", d: "2 → 6-dic (sigue abierta)", rt: 0, pr: 0 },
+    { n: "F1 · Tibio + fiestas", d: "7 → 18-dic · 12 días", rt: 25 * 12, pr: 60 * 12 },
+    { n: "F2a · Navidad", d: "19 → 25-dic · 7 días", rt: 25 * 7, pr: 35 * 7 },
+    { n: "F2b · Fin de año", d: "26-dic → 1-ene · 7 días", rt: 25 * 7, pr: 100 * 7 },
+    { n: "F3 · Febrero–marzo", d: "2 → 10-ene · 9 días", rt: 30 * 9, pr: 100 * 9 }
+  ];
+  var max = 1170, box = document.getElementById("phases");
+  ph.forEach(function (p) {
+    var r = document.createElement("div"); r.className = "ph";
+    var tot = p.rt + p.pr;
+    var lab = '<div class="lab"><b>' + p.n + '</b><small>' + p.d + '</small></div>';
+    var tr;
+    if (!tot) tr = '<div class="track"><span class="zero">0 · ningún peso hasta el Gate M</span></div>';
+    else tr = '<div class="track"><span class="rt" style="width:' + (p.rt / max * 80) + '%"></span><span class="pr" style="width:' + (p.pr / max * 80) + '%"></span><span class="val">USD ' + tot.toLocaleString("es-AR") + ' <span style="color:var(--muted)">(' + p.rt.toLocaleString("es-AR") + ' + ' + p.pr.toLocaleString("es-AR") + ')</span></span></div>';
+    r.innerHTML = lab + tr; box.appendChild(r);
+  });
+})();
+</script>
+</body>
+</html>
